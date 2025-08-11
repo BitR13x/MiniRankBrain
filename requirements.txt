@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+faiss-cpu
+sentence-transformers
+numpy
+gc
+binascii
+re
+pathlib
+concurrently
