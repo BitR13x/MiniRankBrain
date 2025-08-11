@@ -15,11 +15,11 @@ Reason why and how is explained in article right here:
 
 # How search works
 
-User Query
-→ Embedding Vector
-→ Compare with known query-doc pairs (semantic match)
-→ Retrieve & Re-rank top results
-→ Final result list for user
+- User Query
+- → Embedding Vector
+- → Compare with known query-doc pairs (semantic match)
+- → Retrieve & Re-rank top results
+- → Final result list for user
 
 
 # Think of RankBrain as:
