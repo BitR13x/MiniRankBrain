@@ -10,7 +10,8 @@ It calculates the query's embedding vector and fetches directories with comparab
 
 These search functionalities are supported by embedding techniques and efficient indexing, ensuring accurate and fast retrieval of relevant items.
 
-
+Reason why and how is explained in article right here:
+[https://medium.com/@bitr13x](https://medium.com/@bitr13x/google-search-engine-pagerank-and-webcrawling-and-creating-own-search-engine-for-directories-052517cb2a3b)
 
 # How search works
 
